@@ -809,3 +809,5 @@ Built with modern web technologies and best practices for a premium user experie
 ---
 
 **Made with ❤️ for Yangman's Stores, Oriental Mindoro**
+#   y a n g m a n 1 . 0  
+ 
